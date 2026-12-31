@@ -1,0 +1,6 @@
+{
+  "name": "ZION.CITY",
+  "description": "ZION.CITY — одно окно для жизни, общения и бизнеса. Семейный чат, новости, документы, магазины, услуги, CRM и финансы со встроенным ИИ-помощником ERIC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
